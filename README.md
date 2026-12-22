@@ -1,4 +1,5 @@
-# AttendanceMS
+# Attendance Management system by Rafael
+
 Attendance Management System
 * Web App + Android App
 * Offline Attendance Facility in App ( attendance can be taken even when offline).
